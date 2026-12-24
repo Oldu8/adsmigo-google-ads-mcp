@@ -2,7 +2,7 @@
 
 **English** · [Українська](README.uk.md) · [Español](README.es.md)
 
-adsmigo lets you manage Google Ads from Claude and ChatGPT: you ask in chat, the assistant reads the account and prepares the changes. A person approves every change before it is applied. Every applied change goes to a fixes log, and its result is reviewed after 7, 14 and 30 days. The service is hosted: you sign in with Google and add one address to your assistant, with no Google Cloud project, developer token or code.
+adsmigo lets you manage Google Ads from Claude and ChatGPT: you ask in chat, the assistant reads the account and prepares the changes. A person approves every change before it is applied. Every applied change goes to a fixes log, and its result is reviewed after 7, 14 and 30 days. The service is hosted: you sign in with Google and add one address to your assistant, with no Google Cloud project and no code.
 
 **Website:** [adsmigo.app/en/connector](https://adsmigo.app/en/connector)
 
@@ -111,13 +111,13 @@ The free plan is read-only: it cannot change anything. What we store is on [What
 
 **Not Google’s official Google Ads MCP server**
 
-Google publishes an open-source server built for developers: you run it yourself, set up a Google Cloud project, and it mostly reads. adsmigo is hosted, needs nothing beyond signing in with Google, and can also change the account, with a person’s approval of every change and a fixes log that is reviewed.
+Google publishes an open-source server built for developers: you run it yourself, set up a Google Cloud project, and it changes only assets, labels and negative keywords. adsmigo is hosted, needs nothing beyond signing in with Google, and can also change the account, with a person’s approval of every change and a fixes log that is reviewed.
 
 **Not AdAmigo.ai and not adsmigo.com**
 
 adsmigo is not AdAmigo.ai and not adsmigo.com: the names look alike, but adsmigo is not related to either. Its only address is adsmigo.app, and it works with Google Ads only.
 
-More on Google’s server: [What a Google Ads MCP is, and how Google’s server works](https://adsmigo.app/en/blog/what-is-google-ads-mcp). Other connectors that can change an account: [a comparison of 21 options](https://adsmigo.app/en/blog/google-ads-mcp-connectors-with-write-access).
+More on Google’s server: [What a Google Ads MCP is, and how Google’s server works](https://adsmigo.app/en/blog/what-is-google-ads-mcp). How adsmigo differs from other connectors that can change an account: [a comparison with seven of them](https://adsmigo.app/en/blog/google-ads-mcp-connectors-with-write-access).
 
 ## Pricing
 

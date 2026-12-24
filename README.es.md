@@ -2,7 +2,7 @@
 
 [English](README.md) · [Українська](README.uk.md) · **Español**
 
-adsmigo es un asistente de IA para Google Ads en Claude y ChatGPT: lo pides en el chat, y el asistente lee la cuenta y prepara los cambios. Una persona aprueba cada cambio antes de que se aplique. Cada cambio aplicado va a un registro de cambios y su resultado se revisa a los 7, 14 y 30 días. El servicio está alojado: inicias sesión con Google y añades una dirección a tu asistente, sin proyecto de Google Cloud, developer token ni código.
+adsmigo es un asistente de IA para Google Ads en Claude y ChatGPT: lo pides en el chat, y el asistente lee la cuenta y prepara los cambios. Una persona aprueba cada cambio antes de que se aplique. Cada cambio aplicado va a un registro de cambios y su resultado se revisa a los 7, 14 y 30 días. El servicio está alojado: inicias sesión con Google y añades una dirección a tu asistente, sin proyecto de Google Cloud ni código.
 
 **Sitio web:** [adsmigo.app/es/connector](https://adsmigo.app/es/connector)
 
@@ -111,13 +111,13 @@ El plan gratuito es de solo lectura: no puede cambiar nada. Lo que guardamos est
 
 **No es el servidor MCP oficial de Google para Google Ads**
 
-Google publica un servidor de código abierto pensado para desarrolladores: lo ejecutas tú, configuras un proyecto de Google Cloud y, sobre todo, lee datos. adsmigo está alojado, solo necesita que inicies sesión con Google y además puede cambiar la cuenta, con la aprobación de una persona en cada cambio y un registro de cambios que se revisa.
+Google publica un servidor de código abierto pensado para desarrolladores: lo ejecutas tú, configuras un proyecto de Google Cloud y solo cambia recursos (assets), etiquetas y palabras clave negativas. adsmigo está alojado, solo necesita que inicies sesión con Google y además puede cambiar la cuenta, con la aprobación de una persona en cada cambio y un registro de cambios que se revisa.
 
 **No es AdAmigo.ai ni adsmigo.com**
 
 adsmigo no es AdAmigo.ai ni adsmigo.com: los nombres se parecen, pero adsmigo no tiene relación con ninguno de los dos. Su única dirección es adsmigo.app y trabaja solo con Google Ads.
 
-Más sobre el servidor de Google: [Qué es un MCP de Google Ads y cómo funciona el servidor de Google](https://adsmigo.app/es/blog/what-is-google-ads-mcp). Otros conectores que pueden cambiar una cuenta: [comparativa de 21 opciones](https://adsmigo.app/es/blog/google-ads-mcp-connectors-with-write-access).
+Más sobre el servidor de Google: [Qué es un MCP de Google Ads y cómo funciona el servidor de Google](https://adsmigo.app/es/blog/what-is-google-ads-mcp). En qué se diferencia adsmigo de otros conectores que pueden cambiar una cuenta: [comparativa con siete de ellos](https://adsmigo.app/es/blog/google-ads-mcp-connectors-with-write-access).
 
 ## Precios
 
