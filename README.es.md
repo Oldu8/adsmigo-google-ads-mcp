@@ -117,7 +117,7 @@ Google publica un servidor de código abierto pensado para desarrolladores: lo e
 
 adsmigo no es AdAmigo.ai ni adsmigo.com: los nombres se parecen, pero adsmigo no tiene relación con ninguno de los dos. Su única dirección es adsmigo.app y trabaja solo con Google Ads.
 
-Más sobre el servidor de Google: [Qué es un MCP de Google Ads y cómo funciona el servidor de Google](https://adsmigo.app/es/blog/what-is-google-ads-mcp).
+Más sobre el servidor de Google: [Qué es un MCP de Google Ads y cómo funciona el servidor de Google](https://adsmigo.app/es/blog/what-is-google-ads-mcp). Otros conectores que pueden cambiar una cuenta: [comparativa de 21 opciones](https://adsmigo.app/es/blog/google-ads-mcp-connectors-with-write-access).
 
 ## Precios
 

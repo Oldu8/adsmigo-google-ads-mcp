@@ -117,7 +117,7 @@ Google publishes an open-source server built for developers: you run it yourself
 
 adsmigo is not AdAmigo.ai and not adsmigo.com: the names look alike, but adsmigo is not related to either. Its only address is adsmigo.app, and it works with Google Ads only.
 
-More on Google’s server: [What a Google Ads MCP is, and how Google’s server works](https://adsmigo.app/en/blog/what-is-google-ads-mcp).
+More on Google’s server: [What a Google Ads MCP is, and how Google’s server works](https://adsmigo.app/en/blog/what-is-google-ads-mcp). Other connectors that can change an account: [a comparison of 21 options](https://adsmigo.app/en/blog/google-ads-mcp-connectors-with-write-access).
 
 ## Pricing
 
