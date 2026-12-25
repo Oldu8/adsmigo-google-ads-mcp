@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.adsmigo/google-ads",
+  "title": "adsmigo: Google Ads MCP connector",
+  "description": "Manage Google Ads from Claude and ChatGPT. A person approves every change. Hosted, OAuth sign-in.",
+  "version": "1.0.0",
+  "websiteUrl": "https://adsmigo.app/en/connector",
+  "icons": [
+    {
+      "src": "https://adsmigo.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.adsmigo.app/mcp/{account_slug}",
+      "variables": {
+        "account_slug": {
+          "description": "Your ad account's address: sign in with Google in the adsmigo cabinet and copy it from there.",
+          "isRequired": true
+        }
+      }
+    }
+  ]
+}
